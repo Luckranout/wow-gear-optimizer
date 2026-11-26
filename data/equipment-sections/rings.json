@@ -48,7 +48,7 @@
         },
         {
           "type": {
-            "name": "haste"
+            "name": "mastery"
           },
           "value": 75,
           "source": "Blizzard preview_item.stats"
