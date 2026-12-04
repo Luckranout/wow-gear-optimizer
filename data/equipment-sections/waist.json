@@ -62,7 +62,7 @@
         },
         {
           "type": {
-            "name": "mastery"
+            "name": "haste"
           },
           "value": 28,
           "source": "Blizzard preview_item.stats"
@@ -73,7 +73,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/237907?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/237907?namespace=static-12.1.7_71067-us"
         },
         "id": 237907
       },
@@ -169,14 +169,14 @@
         },
         {
           "type": {
-            "name": "versatility"
+            "name": "haste"
           },
           "value": 49,
           "source": "Blizzard preview_item.stats"
         },
         {
           "type": {
-            "name": "mastery"
+            "name": "versatility"
           },
           "value": 49,
           "source": "Blizzard preview_item.stats"
@@ -187,7 +187,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/239649?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/239649?namespace=static-12.1.7_71067-us"
         },
         "id": 239649
       },
@@ -286,14 +286,14 @@
         },
         {
           "type": {
-            "name": "criticalStrike"
+            "name": "haste"
           },
           "value": 28,
           "source": "Blizzard preview_item.stats"
         },
         {
           "type": {
-            "name": "haste"
+            "name": "mastery"
           },
           "value": 28,
           "source": "Blizzard preview_item.stats"
@@ -304,7 +304,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/239682?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/239682?namespace=static-12.1.7_71067-us"
         },
         "id": 239682
       },
@@ -414,14 +414,14 @@
         },
         {
           "type": {
-            "name": "versatility"
+            "name": "criticalStrike"
           },
           "value": 28,
           "source": "Blizzard preview_item.stats"
         },
         {
           "type": {
-            "name": "mastery"
+            "name": "haste"
           },
           "value": 28,
           "source": "Blizzard preview_item.stats"
@@ -432,7 +432,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/244557?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/244557?namespace=static-12.1.7_71067-us"
         },
         "id": 244557
       },
@@ -535,14 +535,14 @@
         },
         {
           "type": {
-            "name": "criticalStrike"
+            "name": "versatility"
           },
           "value": 28,
           "source": "Blizzard preview_item.stats"
         },
         {
           "type": {
-            "name": "haste"
+            "name": "mastery"
           },
           "value": 28,
           "source": "Blizzard preview_item.stats"
@@ -553,7 +553,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/244565?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/244565?namespace=static-12.1.7_71067-us"
         },
         "id": 244565
       },
@@ -674,7 +674,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/244606?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/244606?namespace=static-12.1.7_71067-us"
         },
         "id": 244606
       },
@@ -805,7 +805,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/251144?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/251144?namespace=static-12.1.7_71067-us"
         },
         "id": 251144
       },
@@ -942,7 +942,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/251155?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/251155?namespace=static-12.1.7_71067-us"
         },
         "id": 251155
       },
@@ -1072,7 +1072,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/251185?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/251185?namespace=static-12.1.7_71067-us"
         },
         "id": 251185
       },
@@ -1216,7 +1216,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/251189?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/251189?namespace=static-12.1.7_71067-us"
         },
         "id": 251189
       },
@@ -1346,7 +1346,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/251222?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/251222?namespace=static-12.1.7_71067-us"
         },
         "id": 251222
       },
@@ -1490,7 +1490,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/251228?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/251228?namespace=static-12.1.7_71067-us"
         },
         "id": 251228
       },
@@ -1627,7 +1627,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/251235?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/251235?namespace=static-12.1.7_71067-us"
         },
         "id": 251235
       },

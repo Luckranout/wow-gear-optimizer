@@ -59,7 +59,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/245751?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/245751?namespace=static-12.1.7_71067-us"
         },
         "id": 245751
       },
@@ -125,7 +125,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/245752?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/245752?namespace=static-12.1.7_71067-us"
         },
         "id": 245752
       },
@@ -225,7 +225,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/245753?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/245753?namespace=static-12.1.7_71067-us"
         },
         "id": 245753
       },
@@ -298,7 +298,7 @@
       "description": "Stand in the Light, and be made whole.",
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/250214?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/250214?namespace=static-12.1.7_71067-us"
         },
         "id": 250214
       },
@@ -393,7 +393,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/250215?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/250215?namespace=static-12.1.7_71067-us"
         },
         "id": 250215
       },
@@ -453,7 +453,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/250224?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/250224?namespace=static-12.1.7_71067-us"
         },
         "id": 250224
       },
@@ -544,7 +544,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/250225?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/250225?namespace=static-12.1.7_71067-us"
         },
         "id": 250225
       },
@@ -646,7 +646,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/250228?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/250228?namespace=static-12.1.7_71067-us"
         },
         "id": 250228
       },
@@ -714,7 +714,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/250229?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/250229?namespace=static-12.1.7_71067-us"
         },
         "id": 250229
       },
@@ -809,7 +809,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/250238?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/250238?namespace=static-12.1.7_71067-us"
         },
         "id": 250238
       },
@@ -911,7 +911,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/250243?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/250243?namespace=static-12.1.7_71067-us"
         },
         "id": 250243
       },
@@ -971,7 +971,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/250244?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/250244?namespace=static-12.1.7_71067-us"
         },
         "id": 250244
       },
@@ -1048,7 +1048,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/250245?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/250245?namespace=static-12.1.7_71067-us"
         },
         "id": 250245
       },
@@ -1116,7 +1116,7 @@
       "description": "A draught from a species long lost everywhere but in dreams.",
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/250248?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/250248?namespace=static-12.1.7_71067-us"
         },
         "id": 250248
       },
@@ -1204,7 +1204,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/250254?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/250254?namespace=static-12.1.7_71067-us"
         },
         "id": 250254
       },
@@ -1292,7 +1292,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/250255?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/250255?namespace=static-12.1.7_71067-us"
         },
         "id": 250255
       },
@@ -1394,7 +1394,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/250259?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/250259?namespace=static-12.1.7_71067-us"
         },
         "id": 250259
       },
@@ -2749,7 +2749,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/273794?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/273794?namespace=static-12.1.7_71067-us"
         },
         "id": 273794
       },
@@ -2837,7 +2837,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/273795?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/273795?namespace=static-12.1.7_71067-us"
         },
         "id": 273795
       },
@@ -2939,7 +2939,7 @@
       "description": "Questionable? Yes. Potable?... Technically yes.",
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/273796?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/273796?namespace=static-12.1.7_71067-us"
         },
         "id": 273796
       },
@@ -3014,7 +3014,7 @@
       "description": "Aged and worn, it has led the Amani to countless victories in ages past.",
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/273797?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/273797?namespace=static-12.1.7_71067-us"
         },
         "id": 273797
       },

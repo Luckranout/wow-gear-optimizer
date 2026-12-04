@@ -62,14 +62,14 @@
         },
         {
           "type": {
-            "name": "haste"
+            "name": "criticalStrike"
           },
           "value": 21,
           "source": "Blizzard preview_item.stats"
         },
         {
           "type": {
-            "name": "versatility"
+            "name": "haste"
           },
           "value": 21,
           "source": "Blizzard preview_item.stats"
@@ -80,7 +80,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/239678?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/239678?namespace=static-12.1.7_71067-us"
         },
         "id": 239678
       },
@@ -208,7 +208,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/251132?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/251132?namespace=static-12.1.7_71067-us"
         },
         "id": 251132
       },
@@ -352,7 +352,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/251190?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/251190?namespace=static-12.1.7_71067-us"
         },
         "id": 251190
       },

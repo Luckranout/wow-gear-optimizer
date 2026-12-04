@@ -48,7 +48,7 @@
         },
         {
           "type": {
-            "name": "mastery"
+            "name": "haste"
           },
           "value": 75,
           "source": "Blizzard preview_item.stats"
@@ -59,7 +59,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/240951?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/240951?namespace=static-12.1.7_71067-us"
         },
         "id": 240951
       },
@@ -159,7 +159,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/251136?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/251136?namespace=static-12.1.7_71067-us"
         },
         "id": 251136
       },
@@ -275,7 +275,7 @@
       "description": "The Hoardmonger was strangely attached to this 'precious' ring.",
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/251148?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/251148?namespace=static-12.1.7_71067-us"
         },
         "id": 251148
       },
@@ -391,7 +391,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/251194?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/251194?namespace=static-12.1.7_71067-us"
         },
         "id": 251194
       },
@@ -507,7 +507,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/252258?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/252258?namespace=static-12.1.7_71067-us"
         },
         "id": 252258
       },
@@ -971,7 +971,7 @@
       "description": "A simple but durable ring, once worn by the Warlord Zul'jin himself.",
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/273792?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/273792?namespace=static-12.1.7_71067-us"
         },
         "id": 273792
       },

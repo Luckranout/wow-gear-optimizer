@@ -41,14 +41,14 @@
         },
         {
           "type": {
-            "name": "haste"
+            "name": "criticalStrike"
           },
           "value": 75,
           "source": "Blizzard preview_item.stats"
         },
         {
           "type": {
-            "name": "versatility"
+            "name": "mastery"
           },
           "value": 75,
           "source": "Blizzard preview_item.stats"
@@ -59,7 +59,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/240952?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/240952?namespace=static-12.1.7_71067-us"
         },
         "id": 240952
       },
@@ -159,7 +159,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/251142?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/251142?namespace=static-12.1.7_71067-us"
         },
         "id": 251142
       },
@@ -275,7 +275,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/251173?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/251173?namespace=static-12.1.7_71067-us"
         },
         "id": 251173
       },
@@ -409,7 +409,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/251234?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/251234?namespace=static-12.1.7_71067-us"
         },
         "id": 251234
       },
@@ -901,7 +901,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/273781?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/273781?namespace=static-12.1.7_71067-us"
         },
         "id": 273781
       },
