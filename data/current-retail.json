@@ -6,7 +6,7 @@
   "season": 2,
   "patch": "12.1.0",
   "status": "season-2-plus-source-imported",
-  "updatedAt": "2026-12-04T17:27:42.940386+00:00",
+  "updatedAt": "2026-12-05T17:28:01.871249+00:00",
   "source": "Blizzard Game Data API",
   "items": [
     {
@@ -3096,7 +3096,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/271878?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/271878?namespace=static-12.1.7_71067-us"
         },
         "id": 271878
       },
@@ -3219,7 +3219,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/271876?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/271876?namespace=static-12.1.7_71067-us"
         },
         "id": 271876
       },
@@ -3342,7 +3342,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/271875?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/271875?namespace=static-12.1.7_71067-us"
         },
         "id": 271875
       },
@@ -3458,7 +3458,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/271874?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/271874?namespace=static-12.1.7_71067-us"
         },
         "id": 271874
       },
@@ -3582,7 +3582,7 @@
       "description": "Bury dem. They must never know de price we paid.",
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/271093?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/271093?namespace=static-12.1.7_71067-us"
         },
         "id": 271093
       },
@@ -3709,7 +3709,7 @@
       "description": "Upon de bones of each Amani's sacrifice, our empire will rise.",
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/271092?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/271092?namespace=static-12.1.7_71067-us"
         },
         "id": 271092
       },
@@ -3843,7 +3843,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/270930?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/270930?namespace=static-12.1.7_71067-us"
         },
         "id": 270930
       },
@@ -3962,7 +3962,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/270175?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/270175?namespace=static-12.1.7_71067-us"
         },
         "id": 270175
       },
@@ -4057,7 +4057,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/270174?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/270174?namespace=static-12.1.7_71067-us"
         },
         "id": 270174
       },
@@ -4152,7 +4152,7 @@
       "description": "D'you want axe?",
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/270173?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/270173?namespace=static-12.1.7_71067-us"
         },
         "id": 270173
       },
@@ -4220,7 +4220,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/270171?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/270171?namespace=static-12.1.7_71067-us"
         },
         "id": 270171
       },
@@ -4308,7 +4308,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/270170?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/270170?namespace=static-12.1.7_71067-us"
         },
         "id": 270170
       },
@@ -4396,7 +4396,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/270169?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/270169?namespace=static-12.1.7_71067-us"
         },
         "id": 270169
       },
@@ -4484,7 +4484,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/270168?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/270168?namespace=static-12.1.7_71067-us"
         },
         "id": 270168
       },
@@ -4572,7 +4572,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/270167?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/270167?namespace=static-12.1.7_71067-us"
         },
         "id": 270167
       },
@@ -4665,7 +4665,7 @@
       "description": "Crimson. Viscous. Delicious.",
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/270166?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/270166?namespace=static-12.1.7_71067-us"
         },
         "id": 270166
       },
@@ -4760,7 +4760,7 @@
       "description": "Curse of her venom find you.",
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/270165?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/270165?namespace=static-12.1.7_71067-us"
         },
         "id": 270165
       },
@@ -4842,7 +4842,7 @@
       "description": "Disgusting fish! How does this keep happening? I should have total control!",
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/270164?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/270164?namespace=static-12.1.7_71067-us"
         },
         "id": 270164
       },
@@ -4910,7 +4910,7 @@
       "description": "Fight. Scream. Die.",
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/270163?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/270163?namespace=static-12.1.7_71067-us"
         },
         "id": 270163
       },
@@ -4998,7 +4998,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/270162?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/270162?namespace=static-12.1.7_71067-us"
         },
         "id": 270162
       },
@@ -5086,7 +5086,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/270161?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/270161?namespace=static-12.1.7_71067-us"
         },
         "id": 270161
       },
@@ -5181,7 +5181,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/270160?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/270160?namespace=static-12.1.7_71067-us"
         },
         "id": 270160
       },
@@ -5263,7 +5263,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268266?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268266?namespace=static-12.1.7_71067-us"
         },
         "id": 268266
       },
@@ -5393,7 +5393,7 @@
       "description": "The aqir fled before her vicious onslaught, but the rivers of venom left in her wake were indiscriminate.",
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268265?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268265?namespace=static-12.1.7_71067-us"
         },
         "id": 268265
       },
@@ -5531,7 +5531,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268264?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268264?namespace=static-12.1.7_71067-us"
         },
         "id": 268264
       },
@@ -5671,7 +5671,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268263?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268263?namespace=static-12.1.7_71067-us"
         },
         "id": 268263
       },
@@ -5808,7 +5808,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268262?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268262?namespace=static-12.1.7_71067-us"
         },
         "id": 268262
       },
@@ -5959,7 +5959,7 @@
       "description": "Quite luxurious, despite the spittle.",
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268261?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268261?namespace=static-12.1.7_71067-us"
         },
         "id": 268261
       },
@@ -6096,7 +6096,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268260?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268260?namespace=static-12.1.7_71067-us"
         },
         "id": 268260
       },
@@ -6233,7 +6233,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268259?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268259?namespace=static-12.1.7_71067-us"
         },
         "id": 268259
       },
@@ -6370,7 +6370,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268258?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268258?namespace=static-12.1.7_71067-us"
         },
         "id": 268258
       },
@@ -6500,7 +6500,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268257?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268257?namespace=static-12.1.7_71067-us"
         },
         "id": 268257
       },
@@ -6644,7 +6644,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268256?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268256?namespace=static-12.1.7_71067-us"
         },
         "id": 268256
       },
@@ -6774,7 +6774,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268255?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268255?namespace=static-12.1.7_71067-us"
         },
         "id": 268255
       },
@@ -6918,7 +6918,7 @@
       "description": "Little bit of this, little bit of that.",
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268254?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268254?namespace=static-12.1.7_71067-us"
         },
         "id": 268254
       },
@@ -7062,7 +7062,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268253?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268253?namespace=static-12.1.7_71067-us"
         },
         "id": 268253
       },
@@ -7185,7 +7185,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268252?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268252?namespace=static-12.1.7_71067-us"
         },
         "id": 268252
       },
@@ -7301,7 +7301,7 @@
       "description": "The hunger of Ula'tek's most ancient spawn grew until the very end.",
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268251?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268251?namespace=static-12.1.7_71067-us"
         },
         "id": 268251
       },
@@ -7417,7 +7417,7 @@
       "description": "Curse of her blood purge you.",
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268250?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268250?namespace=static-12.1.7_71067-us"
         },
         "id": 268250
       },
@@ -7533,7 +7533,7 @@
       "description": "Ooh, a live subject!",
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268249?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268249?namespace=static-12.1.7_71067-us"
         },
         "id": 268249
       },
@@ -7670,7 +7670,7 @@
       "description": "Kale, Ula'tek! Ula'tek ban kale!",
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268248?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268248?namespace=static-12.1.7_71067-us"
         },
         "id": 268248
       },
@@ -7807,7 +7807,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268247?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268247?namespace=static-12.1.7_71067-us"
         },
         "id": 268247
       },
@@ -7944,7 +7944,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268246?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268246?namespace=static-12.1.7_71067-us"
         },
         "id": 268246
       },
@@ -8081,7 +8081,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268245?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268245?namespace=static-12.1.7_71067-us"
         },
         "id": 268245
       },
@@ -8218,7 +8218,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268244?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268244?namespace=static-12.1.7_71067-us"
         },
         "id": 268244
       },
@@ -8348,7 +8348,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268243?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268243?namespace=static-12.1.7_71067-us"
         },
         "id": 268243
       },
@@ -8485,7 +8485,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268242?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268242?namespace=static-12.1.7_71067-us"
         },
         "id": 268242
       },
@@ -8622,7 +8622,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268241?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268241?namespace=static-12.1.7_71067-us"
         },
         "id": 268241
       },
@@ -8766,7 +8766,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268240?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268240?namespace=static-12.1.7_71067-us"
         },
         "id": 268240
       },
@@ -8903,7 +8903,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268239?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268239?namespace=static-12.1.7_71067-us"
         },
         "id": 268239
       },
@@ -9040,7 +9040,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268238?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268238?namespace=static-12.1.7_71067-us"
         },
         "id": 268238
       },
@@ -9177,7 +9177,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268237?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268237?namespace=static-12.1.7_71067-us"
         },
         "id": 268237
       },
@@ -9307,7 +9307,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268236?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268236?namespace=static-12.1.7_71067-us"
         },
         "id": 268236
       },
@@ -9451,7 +9451,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268235?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268235?namespace=static-12.1.7_71067-us"
         },
         "id": 268235
       },
@@ -9588,7 +9588,7 @@
       "description": "Slaughter!",
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268234?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268234?namespace=static-12.1.7_71067-us"
         },
         "id": 268234
       },
@@ -9725,7 +9725,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268233?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268233?namespace=static-12.1.7_71067-us"
         },
         "id": 268233
       },
@@ -9855,7 +9855,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268232?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268232?namespace=static-12.1.7_71067-us"
         },
         "id": 268232
       },
@@ -9999,7 +9999,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268231?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268231?namespace=static-12.1.7_71067-us"
         },
         "id": 268231
       },
@@ -10136,7 +10136,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268230?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268230?namespace=static-12.1.7_71067-us"
         },
         "id": 268230
       },
@@ -10273,7 +10273,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268229?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268229?namespace=static-12.1.7_71067-us"
         },
         "id": 268229
       },
@@ -10403,7 +10403,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268228?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268228?namespace=static-12.1.7_71067-us"
         },
         "id": 268228
       },
@@ -10547,7 +10547,7 @@
       "description": "Thoroughly cleansed with fish to remove all traces of possession.",
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268227?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268227?namespace=static-12.1.7_71067-us"
         },
         "id": 268227
       },
@@ -10684,7 +10684,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268226?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268226?namespace=static-12.1.7_71067-us"
         },
         "id": 268226
       },
@@ -10821,7 +10821,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268225?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268225?namespace=static-12.1.7_71067-us"
         },
         "id": 268225
       },
@@ -10958,7 +10958,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268224?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268224?namespace=static-12.1.7_71067-us"
         },
         "id": 268224
       },
@@ -11095,7 +11095,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268223?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268223?namespace=static-12.1.7_71067-us"
         },
         "id": 268223
       },
@@ -11232,7 +11232,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268222?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268222?namespace=static-12.1.7_71067-us"
         },
         "id": 268222
       },
@@ -11362,7 +11362,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268221?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268221?namespace=static-12.1.7_71067-us"
         },
         "id": 268221
       },
@@ -11506,7 +11506,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268220?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268220?namespace=static-12.1.7_71067-us"
         },
         "id": 268220
       },
@@ -11643,7 +11643,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268219?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268219?namespace=static-12.1.7_71067-us"
         },
         "id": 268219
       },
@@ -11773,7 +11773,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268218?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268218?namespace=static-12.1.7_71067-us"
         },
         "id": 268218
       },
@@ -11917,7 +11917,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268217?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268217?namespace=static-12.1.7_71067-us"
         },
         "id": 268217
       },
@@ -12054,7 +12054,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268216?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268216?namespace=static-12.1.7_71067-us"
         },
         "id": 268216
       },
@@ -12177,7 +12177,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268215?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268215?namespace=static-12.1.7_71067-us"
         },
         "id": 268215
       },
@@ -12300,7 +12300,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268214?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268214?namespace=static-12.1.7_71067-us"
         },
         "id": 268214
       },
@@ -12437,7 +12437,7 @@
       "description": "De loa say our grandfather, de great Zul'jin, betrayed them. But why believe them?",
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268213?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268213?namespace=static-12.1.7_71067-us"
         },
         "id": 268213
       },
@@ -12561,7 +12561,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268211?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268211?namespace=static-12.1.7_71067-us"
         },
         "id": 268211
       },
@@ -12702,7 +12702,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268210?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268210?namespace=static-12.1.7_71067-us"
         },
         "id": 268210
       },
@@ -12849,7 +12849,7 @@
       "description": "Do you submit to de loa, or do de loa submit to you?",
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268209?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268209?namespace=static-12.1.7_71067-us"
         },
         "id": 268209
       },
@@ -12973,7 +12973,7 @@
       "description": "Others had noticed her obsession. Did he ignore it? Or could he not see his sister for what she had become?",
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268208?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268208?namespace=static-12.1.7_71067-us"
         },
         "id": 268208
       },
@@ -13106,7 +13106,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268207?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268207?namespace=static-12.1.7_71067-us"
         },
         "id": 268207
       },
@@ -13230,7 +13230,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268206?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268206?namespace=static-12.1.7_71067-us"
         },
         "id": 268206
       },
@@ -13370,7 +13370,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268205?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268205?namespace=static-12.1.7_71067-us"
         },
         "id": 268205
       },
@@ -13501,7 +13501,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268204?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268204?namespace=static-12.1.7_71067-us"
         },
         "id": 268204
       },
@@ -13642,7 +13642,7 @@
       "description": "\"Dis be de only way.\" - Nek'zali",
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268203?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268203?namespace=static-12.1.7_71067-us"
         },
         "id": 268203
       },
@@ -13776,7 +13776,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268202?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268202?namespace=static-12.1.7_71067-us"
         },
         "id": 268202
       },
@@ -13917,7 +13917,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268201?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268201?namespace=static-12.1.7_71067-us"
         },
         "id": 268201
       },
@@ -14057,7 +14057,7 @@
       "description": "Good thing he kept it at the bottom of his bags.",
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268200?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268200?namespace=static-12.1.7_71067-us"
         },
         "id": 268200
       },
@@ -14187,7 +14187,7 @@
       "description": "Pop, pop, pop.",
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268199?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268199?namespace=static-12.1.7_71067-us"
         },
         "id": 268199
       },
@@ -14317,7 +14317,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268198?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268198?namespace=static-12.1.7_71067-us"
         },
         "id": 268198
       },
@@ -14447,7 +14447,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268197?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268197?namespace=static-12.1.7_71067-us"
         },
         "id": 268197
       },
@@ -14584,7 +14584,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268196?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268196?namespace=static-12.1.7_71067-us"
         },
         "id": 268196
       },
@@ -37484,7 +37484,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/281227?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/281227?namespace=static-12.1.7_71067-us"
         },
         "id": 281227
       },
@@ -37545,7 +37545,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/275938?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/275938?namespace=static-12.1.7_71067-us"
         },
         "id": 275938
       },
@@ -37606,7 +37606,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/275937?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/275937?namespace=static-12.1.7_71067-us"
         },
         "id": 275937
       },

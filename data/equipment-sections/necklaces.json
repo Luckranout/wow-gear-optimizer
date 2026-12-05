@@ -525,7 +525,7 @@
       "description": "Curse of her blood purge you.",
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268250?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268250?namespace=static-12.1.7_71067-us"
         },
         "id": 268250
       },
@@ -641,7 +641,7 @@
       "description": "The hunger of Ula'tek's most ancient spawn grew until the very end.",
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268251?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268251?namespace=static-12.1.7_71067-us"
         },
         "id": 268251
       },
@@ -771,7 +771,7 @@
       "description": "The aqir fled before her vicious onslaught, but the rivers of venom left in her wake were indiscriminate.",
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268265?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268265?namespace=static-12.1.7_71067-us"
         },
         "id": 268265
       },

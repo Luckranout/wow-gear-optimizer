@@ -496,7 +496,7 @@
       "description": "Kale, Ula'tek! Ula'tek ban kale!",
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268248?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268248?namespace=static-12.1.7_71067-us"
         },
         "id": 268248
       },
@@ -640,7 +640,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268253?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268253?namespace=static-12.1.7_71067-us"
         },
         "id": 268253
       },

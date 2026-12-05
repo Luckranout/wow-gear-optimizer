@@ -1764,7 +1764,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268216?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268216?namespace=static-12.1.7_71067-us"
         },
         "id": 268216
       },
@@ -1901,7 +1901,7 @@
       "description": "Thoroughly cleansed with fish to remove all traces of possession.",
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268227?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268227?namespace=static-12.1.7_71067-us"
         },
         "id": 268227
       },
@@ -2031,7 +2031,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268232?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268232?namespace=static-12.1.7_71067-us"
         },
         "id": 268232
       },
@@ -2175,7 +2175,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268244?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268244?namespace=static-12.1.7_71067-us"
         },
         "id": 268244
       },
@@ -2312,7 +2312,7 @@
       "description": "Little bit of this, little bit of that.",
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268254?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268254?namespace=static-12.1.7_71067-us"
         },
         "id": 268254
       },
@@ -2449,7 +2449,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268256?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268256?namespace=static-12.1.7_71067-us"
         },
         "id": 268256
       },
@@ -2579,7 +2579,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268257?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268257?namespace=static-12.1.7_71067-us"
         },
         "id": 268257
       },
@@ -2723,7 +2723,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268259?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268259?namespace=static-12.1.7_71067-us"
         },
         "id": 268259
       },

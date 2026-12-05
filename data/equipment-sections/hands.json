@@ -1764,7 +1764,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268220?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268220?namespace=static-12.1.7_71067-us"
         },
         "id": 268220
       },
@@ -1901,7 +1901,7 @@
       "description": "Slaughter!",
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268234?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268234?namespace=static-12.1.7_71067-us"
         },
         "id": 268234
       },
@@ -2038,7 +2038,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268238?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268238?namespace=static-12.1.7_71067-us"
         },
         "id": 268238
       },
@@ -2168,7 +2168,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268243?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268243?namespace=static-12.1.7_71067-us"
         },
         "id": 268243
       },

@@ -2056,7 +2056,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268218?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268218?namespace=static-12.1.7_71067-us"
         },
         "id": 268218
       },
@@ -2200,7 +2200,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268233?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268233?namespace=static-12.1.7_71067-us"
         },
         "id": 268233
       },
@@ -2337,7 +2337,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268245?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268245?namespace=static-12.1.7_71067-us"
         },
         "id": 268245
       },
@@ -2474,7 +2474,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268247?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268247?namespace=static-12.1.7_71067-us"
         },
         "id": 268247
       },
@@ -2604,7 +2604,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268255?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268255?namespace=static-12.1.7_71067-us"
         },
         "id": 268255
       },
@@ -2748,7 +2748,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268258?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268258?namespace=static-12.1.7_71067-us"
         },
         "id": 268258
       },
@@ -2885,7 +2885,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268260?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268260?namespace=static-12.1.7_71067-us"
         },
         "id": 268260
       },
@@ -3022,7 +3022,7 @@
       "description": "Quite luxurious, despite the spittle.",
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268261?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268261?namespace=static-12.1.7_71067-us"
         },
         "id": 268261
       },

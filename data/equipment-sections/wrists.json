@@ -1918,7 +1918,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268217?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268217?namespace=static-12.1.7_71067-us"
         },
         "id": 268217
       },
@@ -2048,7 +2048,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268228?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268228?namespace=static-12.1.7_71067-us"
         },
         "id": 268228
       },
@@ -2192,7 +2192,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268239?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268239?namespace=static-12.1.7_71067-us"
         },
         "id": 268239
       },
@@ -2329,7 +2329,7 @@
       "description": null,
       "media": {
         "key": {
-          "href": "https://us.api.blizzard.com/data/wow/media/item/268240?namespace=static-12.1.5_70077-us"
+          "href": "https://us.api.blizzard.com/data/wow/media/item/268240?namespace=static-12.1.7_71067-us"
         },
         "id": 268240
       },
