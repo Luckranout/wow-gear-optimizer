@@ -62,14 +62,14 @@
         },
         {
           "type": {
-            "name": "criticalStrike"
+            "name": "versatility"
           },
           "value": 21,
           "source": "Blizzard preview_item.stats"
         },
         {
           "type": {
-            "name": "haste"
+            "name": "mastery"
           },
           "value": 21,
           "source": "Blizzard preview_item.stats"
