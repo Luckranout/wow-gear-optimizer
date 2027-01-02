@@ -6,7 +6,7 @@
   "season": 2,
   "patch": "12.1.0",
   "status": "season-2-plus-source-imported",
-  "updatedAt": "2027-01-01T16:55:25.204658+00:00",
+  "updatedAt": "2027-01-02T15:56:51.450710+00:00",
   "source": "Blizzard Game Data API",
   "items": [
     {
@@ -14710,7 +14710,7 @@
         },
         {
           "type": {
-            "name": "versatility"
+            "name": "criticalStrike"
           },
           "value": 37,
           "source": "Blizzard preview_item.stats"
@@ -14824,14 +14824,14 @@
         },
         {
           "type": {
-            "name": "criticalStrike"
+            "name": "versatility"
           },
           "value": 37,
           "source": "Blizzard preview_item.stats"
         },
         {
           "type": {
-            "name": "versatility"
+            "name": "mastery"
           },
           "value": 37,
           "source": "Blizzard preview_item.stats"
@@ -14938,14 +14938,14 @@
         },
         {
           "type": {
-            "name": "versatility"
+            "name": "haste"
           },
           "value": 65,
           "source": "Blizzard preview_item.stats"
         },
         {
           "type": {
-            "name": "mastery"
+            "name": "versatility"
           },
           "value": 65,
           "source": "Blizzard preview_item.stats"
@@ -15048,14 +15048,14 @@
         },
         {
           "type": {
-            "name": "haste"
+            "name": "criticalStrike"
           },
           "value": 46,
           "source": "Blizzard preview_item.stats"
         },
         {
           "type": {
-            "name": "versatility"
+            "name": "mastery"
           },
           "value": 46,
           "source": "Blizzard preview_item.stats"
@@ -15272,14 +15272,14 @@
         },
         {
           "type": {
-            "name": "criticalStrike"
+            "name": "haste"
           },
           "value": 37,
           "source": "Blizzard preview_item.stats"
         },
         {
           "type": {
-            "name": "haste"
+            "name": "mastery"
           },
           "value": 37,
           "source": "Blizzard preview_item.stats"
@@ -15500,7 +15500,7 @@
         },
         {
           "type": {
-            "name": "haste"
+            "name": "criticalStrike"
           },
           "value": 46,
           "source": "Blizzard preview_item.stats"
@@ -15727,7 +15727,7 @@
         },
         {
           "type": {
-            "name": "haste"
+            "name": "versatility"
           },
           "value": 65,
           "source": "Blizzard preview_item.stats"
@@ -15837,7 +15837,7 @@
         },
         {
           "type": {
-            "name": "versatility"
+            "name": "haste"
           },
           "value": 65,
           "source": "Blizzard preview_item.stats"
@@ -15940,14 +15940,14 @@
         },
         {
           "type": {
-            "name": "versatility"
+            "name": "haste"
           },
           "value": 32,
           "source": "Blizzard preview_item.stats"
         },
         {
           "type": {
-            "name": "mastery"
+            "name": "versatility"
           },
           "value": 32,
           "source": "Blizzard preview_item.stats"
@@ -16050,14 +16050,14 @@
         },
         {
           "type": {
-            "name": "versatility"
+            "name": "criticalStrike"
           },
           "value": 23,
           "source": "Blizzard preview_item.stats"
         },
         {
           "type": {
-            "name": "mastery"
+            "name": "versatility"
           },
           "value": 23,
           "source": "Blizzard preview_item.stats"
@@ -16527,7 +16527,7 @@
         },
         {
           "type": {
-            "name": "criticalStrike"
+            "name": "mastery"
           },
           "value": 55,
           "source": "Blizzard preview_item.stats"
@@ -16641,7 +16641,7 @@
         },
         {
           "type": {
-            "name": "mastery"
+            "name": "criticalStrike"
           },
           "value": 55,
           "source": "Blizzard preview_item.stats"
@@ -16869,7 +16869,7 @@
         },
         {
           "type": {
-            "name": "criticalStrike"
+            "name": "mastery"
           },
           "value": 41,
           "source": "Blizzard preview_item.stats"
@@ -16983,7 +16983,7 @@
         },
         {
           "type": {
-            "name": "criticalStrike"
+            "name": "mastery"
           },
           "value": 41,
           "source": "Blizzard preview_item.stats"
@@ -17097,7 +17097,7 @@
         },
         {
           "type": {
-            "name": "haste"
+            "name": "versatility"
           },
           "value": 41,
           "source": "Blizzard preview_item.stats"
@@ -17553,7 +17553,7 @@
         },
         {
           "type": {
-            "name": "versatility"
+            "name": "criticalStrike"
           },
           "value": 74,
           "source": "Blizzard preview_item.stats"
@@ -17660,7 +17660,7 @@
         },
         {
           "type": {
-            "name": "criticalStrike"
+            "name": "haste"
           },
           "value": 74,
           "source": "Blizzard preview_item.stats"
@@ -18430,7 +18430,7 @@
         },
         {
           "type": {
-            "name": "mastery"
+            "name": "haste"
           },
           "value": 49,
           "source": "Blizzard preview_item.stats"
@@ -18668,7 +18668,7 @@
         },
         {
           "type": {
-            "name": "haste"
+            "name": "mastery"
           },
           "value": 28,
           "source": "Blizzard preview_item.stats"
@@ -18782,14 +18782,14 @@
         },
         {
           "type": {
-            "name": "haste"
+            "name": "criticalStrike"
           },
           "value": 37,
           "source": "Blizzard preview_item.stats"
         },
         {
           "type": {
-            "name": "mastery"
+            "name": "haste"
           },
           "value": 37,
           "source": "Blizzard preview_item.stats"
@@ -18903,14 +18903,14 @@
         },
         {
           "type": {
-            "name": "criticalStrike"
+            "name": "haste"
           },
           "value": 28,
           "source": "Blizzard preview_item.stats"
         },
         {
           "type": {
-            "name": "versatility"
+            "name": "mastery"
           },
           "value": 28,
           "source": "Blizzard preview_item.stats"
@@ -19024,7 +19024,7 @@
         },
         {
           "type": {
-            "name": "versatility"
+            "name": "haste"
           },
           "value": 28,
           "source": "Blizzard preview_item.stats"
@@ -19145,7 +19145,7 @@
         },
         {
           "type": {
-            "name": "criticalStrike"
+            "name": "haste"
           },
           "value": 37,
           "source": "Blizzard preview_item.stats"
@@ -19273,7 +19273,7 @@
         },
         {
           "type": {
-            "name": "haste"
+            "name": "versatility"
           },
           "value": 37,
           "source": "Blizzard preview_item.stats"
@@ -19394,7 +19394,7 @@
         },
         {
           "type": {
-            "name": "mastery"
+            "name": "haste"
           },
           "value": 28,
           "source": "Blizzard preview_item.stats"
@@ -19508,7 +19508,7 @@
         },
         {
           "type": {
-            "name": "versatility"
+            "name": "criticalStrike"
           },
           "value": 21,
           "source": "Blizzard preview_item.stats"
@@ -19629,14 +19629,14 @@
         },
         {
           "type": {
-            "name": "criticalStrike"
+            "name": "haste"
           },
           "value": 28,
           "source": "Blizzard preview_item.stats"
         },
         {
           "type": {
-            "name": "versatility"
+            "name": "mastery"
           },
           "value": 28,
           "source": "Blizzard preview_item.stats"
@@ -19757,7 +19757,7 @@
         },
         {
           "type": {
-            "name": "versatility"
+            "name": "haste"
           },
           "value": 37,
           "source": "Blizzard preview_item.stats"
@@ -19871,14 +19871,14 @@
         },
         {
           "type": {
-            "name": "criticalStrike"
+            "name": "versatility"
           },
           "value": 28,
           "source": "Blizzard preview_item.stats"
         },
         {
           "type": {
-            "name": "haste"
+            "name": "mastery"
           },
           "value": 28,
           "source": "Blizzard preview_item.stats"
@@ -19999,7 +19999,7 @@
         },
         {
           "type": {
-            "name": "mastery"
+            "name": "versatility"
           },
           "value": 28,
           "source": "Blizzard preview_item.stats"
@@ -20234,14 +20234,14 @@
         },
         {
           "type": {
-            "name": "haste"
+            "name": "criticalStrike"
           },
           "value": 37,
           "source": "Blizzard preview_item.stats"
         },
         {
           "type": {
-            "name": "versatility"
+            "name": "mastery"
           },
           "value": 37,
           "source": "Blizzard preview_item.stats"
@@ -20362,7 +20362,7 @@
         },
         {
           "type": {
-            "name": "versatility"
+            "name": "haste"
           },
           "value": 28,
           "source": "Blizzard preview_item.stats"
@@ -20790,7 +20790,7 @@
         },
         {
           "type": {
-            "name": "versatility"
+            "name": "criticalStrike"
           },
           "value": 28,
           "source": "Blizzard preview_item.stats"
@@ -20911,7 +20911,7 @@
         },
         {
           "type": {
-            "name": "haste"
+            "name": "versatility"
           },
           "value": 28,
           "source": "Blizzard preview_item.stats"
@@ -21032,14 +21032,14 @@
         },
         {
           "type": {
-            "name": "versatility"
+            "name": "criticalStrike"
           },
           "value": 28,
           "source": "Blizzard preview_item.stats"
         },
         {
           "type": {
-            "name": "mastery"
+            "name": "haste"
           },
           "value": 28,
           "source": "Blizzard preview_item.stats"
@@ -21153,14 +21153,14 @@
         },
         {
           "type": {
-            "name": "criticalStrike"
+            "name": "haste"
           },
           "value": 37,
           "source": "Blizzard preview_item.stats"
         },
         {
           "type": {
-            "name": "haste"
+            "name": "versatility"
           },
           "value": 37,
           "source": "Blizzard preview_item.stats"
@@ -21274,14 +21274,14 @@
         },
         {
           "type": {
-            "name": "criticalStrike"
+            "name": "versatility"
           },
           "value": 37,
           "source": "Blizzard preview_item.stats"
         },
         {
           "type": {
-            "name": "versatility"
+            "name": "mastery"
           },
           "value": 37,
           "source": "Blizzard preview_item.stats"
@@ -21395,14 +21395,14 @@
         },
         {
           "type": {
-            "name": "haste"
+            "name": "criticalStrike"
           },
           "value": 28,
           "source": "Blizzard preview_item.stats"
         },
         {
           "type": {
-            "name": "mastery"
+            "name": "haste"
           },
           "value": 28,
           "source": "Blizzard preview_item.stats"
@@ -21537,7 +21537,7 @@
         },
         {
           "type": {
-            "name": "versatility"
+            "name": "mastery"
           },
           "value": 21,
           "source": "Blizzard preview_item.stats"
@@ -21644,14 +21644,14 @@
         },
         {
           "type": {
-            "name": "haste"
+            "name": "criticalStrike"
           },
           "value": 21,
           "source": "Blizzard preview_item.stats"
         },
         {
           "type": {
-            "name": "mastery"
+            "name": "versatility"
           },
           "value": 21,
           "source": "Blizzard preview_item.stats"
@@ -21772,7 +21772,7 @@
         },
         {
           "type": {
-            "name": "haste"
+            "name": "versatility"
           },
           "value": 19,
           "source": "Blizzard preview_item.stats"
@@ -21855,7 +21855,7 @@
         },
         {
           "type": {
-            "name": "mastery"
+            "name": "versatility"
           },
           "value": 49,
           "source": "Blizzard preview_item.stats"
@@ -21973,7 +21973,7 @@
         },
         {
           "type": {
-            "name": "versatility"
+            "name": "haste"
           },
           "value": 23,
           "source": "Blizzard preview_item.stats"
@@ -22091,14 +22091,14 @@
         },
         {
           "type": {
-            "name": "haste"
+            "name": "criticalStrike"
           },
           "value": 23,
           "source": "Blizzard preview_item.stats"
         },
         {
           "type": {
-            "name": "mastery"
+            "name": "versatility"
           },
           "value": 23,
           "source": "Blizzard preview_item.stats"
@@ -22209,7 +22209,7 @@
         },
         {
           "type": {
-            "name": "mastery"
+            "name": "haste"
           },
           "value": 18,
           "source": "Blizzard preview_item.stats"
@@ -22332,7 +22332,7 @@
         },
         {
           "type": {
-            "name": "haste"
+            "name": "versatility"
           },
           "value": 37,
           "source": "Blizzard preview_item.stats"
@@ -22440,7 +22440,7 @@
         },
         {
           "type": {
-            "name": "criticalStrike"
+            "name": "versatility"
           },
           "value": 18,
           "source": "Blizzard preview_item.stats"
@@ -22701,7 +22701,7 @@
         },
         {
           "type": {
-            "name": "mastery"
+            "name": "haste"
           },
           "value": 18,
           "source": "Blizzard preview_item.stats"
@@ -22947,14 +22947,14 @@
         },
         {
           "type": {
-            "name": "versatility"
+            "name": "haste"
           },
           "value": 18,
           "source": "Blizzard preview_item.stats"
         },
         {
           "type": {
-            "name": "mastery"
+            "name": "versatility"
           },
           "value": 18,
           "source": "Blizzard preview_item.stats"
@@ -23071,14 +23071,14 @@
         },
         {
           "type": {
-            "name": "haste"
+            "name": "criticalStrike"
           },
           "value": 18,
           "source": "Blizzard preview_item.stats"
         },
         {
           "type": {
-            "name": "mastery"
+            "name": "haste"
           },
           "value": 18,
           "source": "Blizzard preview_item.stats"
@@ -23322,7 +23322,7 @@
         },
         {
           "type": {
-            "name": "haste"
+            "name": "criticalStrike"
           },
           "value": 28,
           "source": "Blizzard preview_item.stats"
@@ -23443,14 +23443,14 @@
         },
         {
           "type": {
-            "name": "criticalStrike"
+            "name": "haste"
           },
           "value": 28,
           "source": "Blizzard preview_item.stats"
         },
         {
           "type": {
-            "name": "haste"
+            "name": "mastery"
           },
           "value": 28,
           "source": "Blizzard preview_item.stats"
@@ -23564,14 +23564,14 @@
         },
         {
           "type": {
-            "name": "criticalStrike"
+            "name": "haste"
           },
           "value": 37,
           "source": "Blizzard preview_item.stats"
         },
         {
           "type": {
-            "name": "haste"
+            "name": "versatility"
           },
           "value": 37,
           "source": "Blizzard preview_item.stats"
@@ -23806,14 +23806,14 @@
         },
         {
           "type": {
-            "name": "criticalStrike"
+            "name": "haste"
           },
           "value": 28,
           "source": "Blizzard preview_item.stats"
         },
         {
           "type": {
-            "name": "haste"
+            "name": "mastery"
           },
           "value": 28,
           "source": "Blizzard preview_item.stats"
@@ -23934,7 +23934,7 @@
         },
         {
           "type": {
-            "name": "mastery"
+            "name": "haste"
           },
           "value": 28,
           "source": "Blizzard preview_item.stats"
@@ -24048,7 +24048,7 @@
         },
         {
           "type": {
-            "name": "criticalStrike"
+            "name": "haste"
           },
           "value": 37,
           "source": "Blizzard preview_item.stats"
@@ -24170,7 +24170,7 @@
         },
         {
           "type": {
-            "name": "criticalStrike"
+            "name": "versatility"
           },
           "value": 32,
           "source": "Blizzard preview_item.stats"
@@ -24280,14 +24280,14 @@
         },
         {
           "type": {
-            "name": "haste"
+            "name": "versatility"
           },
           "value": 65,
           "source": "Blizzard preview_item.stats"
         },
         {
           "type": {
-            "name": "versatility"
+            "name": "mastery"
           },
           "value": 65,
           "source": "Blizzard preview_item.stats"
@@ -24508,14 +24508,14 @@
         },
         {
           "type": {
-            "name": "haste"
+            "name": "criticalStrike"
           },
           "value": 32,
           "source": "Blizzard preview_item.stats"
         },
         {
           "type": {
-            "name": "versatility"
+            "name": "haste"
           },
           "value": 32,
           "source": "Blizzard preview_item.stats"
@@ -24619,14 +24619,14 @@
         },
         {
           "type": {
-            "name": "haste"
+            "name": "versatility"
           },
           "value": 32,
           "source": "Blizzard preview_item.stats"
         },
         {
           "type": {
-            "name": "versatility"
+            "name": "mastery"
           },
           "value": 32,
           "source": "Blizzard preview_item.stats"
@@ -24743,14 +24743,14 @@
         },
         {
           "type": {
-            "name": "criticalStrike"
+            "name": "haste"
           },
           "value": 49,
           "source": "Blizzard preview_item.stats"
         },
         {
           "type": {
-            "name": "versatility"
+            "name": "mastery"
           },
           "value": 49,
           "source": "Blizzard preview_item.stats"
@@ -24860,14 +24860,14 @@
         },
         {
           "type": {
-            "name": "haste"
+            "name": "versatility"
           },
           "value": 32,
           "source": "Blizzard preview_item.stats"
         },
         {
           "type": {
-            "name": "versatility"
+            "name": "mastery"
           },
           "value": 32,
           "source": "Blizzard preview_item.stats"
@@ -24991,14 +24991,14 @@
         },
         {
           "type": {
-            "name": "haste"
+            "name": "versatility"
           },
           "value": 65,
           "source": "Blizzard preview_item.stats"
         },
         {
           "type": {
-            "name": "versatility"
+            "name": "mastery"
           },
           "value": 65,
           "source": "Blizzard preview_item.stats"
@@ -25108,7 +25108,7 @@
         },
         {
           "type": {
-            "name": "versatility"
+            "name": "criticalStrike"
           },
           "value": 49,
           "source": "Blizzard preview_item.stats"
@@ -207343,7 +207343,7 @@
             },
             {
               "type": {
-                "name": "versatility"
+                "name": "haste"
               },
               "value": 23,
               "source": "Blizzard preview_item.stats"
@@ -207721,14 +207721,14 @@
             },
             {
               "type": {
-                "name": "haste"
+                "name": "criticalStrike"
               },
               "value": 23,
               "source": "Blizzard preview_item.stats"
             },
             {
               "type": {
-                "name": "mastery"
+                "name": "versatility"
               },
               "value": 23,
               "source": "Blizzard preview_item.stats"
@@ -208197,7 +208197,7 @@
             },
             {
               "type": {
-                "name": "criticalStrike"
+                "name": "versatility"
               },
               "value": 32,
               "source": "Blizzard preview_item.stats"
@@ -208665,14 +208665,14 @@
             },
             {
               "type": {
-                "name": "haste"
+                "name": "versatility"
               },
               "value": 65,
               "source": "Blizzard preview_item.stats"
             },
             {
               "type": {
-                "name": "versatility"
+                "name": "mastery"
               },
               "value": 65,
               "source": "Blizzard preview_item.stats"
@@ -209616,14 +209616,14 @@
             },
             {
               "type": {
-                "name": "haste"
+                "name": "criticalStrike"
               },
               "value": 32,
               "source": "Blizzard preview_item.stats"
             },
             {
               "type": {
-                "name": "versatility"
+                "name": "haste"
               },
               "value": 32,
               "source": "Blizzard preview_item.stats"
@@ -210085,14 +210085,14 @@
             },
             {
               "type": {
-                "name": "haste"
+                "name": "versatility"
               },
               "value": 32,
               "source": "Blizzard preview_item.stats"
             },
             {
               "type": {
-                "name": "versatility"
+                "name": "mastery"
               },
               "value": 32,
               "source": "Blizzard preview_item.stats"
@@ -210941,14 +210941,14 @@
             },
             {
               "type": {
-                "name": "criticalStrike"
+                "name": "haste"
               },
               "value": 49,
               "source": "Blizzard preview_item.stats"
             },
             {
               "type": {
-                "name": "versatility"
+                "name": "mastery"
               },
               "value": 49,
               "source": "Blizzard preview_item.stats"
@@ -211416,14 +211416,14 @@
             },
             {
               "type": {
-                "name": "haste"
+                "name": "versatility"
               },
               "value": 32,
               "source": "Blizzard preview_item.stats"
             },
             {
               "type": {
-                "name": "versatility"
+                "name": "mastery"
               },
               "value": 32,
               "source": "Blizzard preview_item.stats"
@@ -211891,14 +211891,14 @@
             },
             {
               "type": {
-                "name": "haste"
+                "name": "versatility"
               },
               "value": 65,
               "source": "Blizzard preview_item.stats"
             },
             {
               "type": {
-                "name": "versatility"
+                "name": "mastery"
               },
               "value": 65,
               "source": "Blizzard preview_item.stats"
@@ -212366,7 +212366,7 @@
             },
             {
               "type": {
-                "name": "versatility"
+                "name": "criticalStrike"
               },
               "value": 49,
               "source": "Blizzard preview_item.stats"
@@ -212869,7 +212869,7 @@
             },
             {
               "type": {
-                "name": "mastery"
+                "name": "versatility"
               },
               "value": 49,
               "source": "Blizzard preview_item.stats"
@@ -213271,7 +213271,7 @@
             },
             {
               "type": {
-                "name": "haste"
+                "name": "versatility"
               },
               "value": 19,
               "source": "Blizzard preview_item.stats"
@@ -213634,7 +213634,7 @@
             },
             {
               "type": {
-                "name": "haste"
+                "name": "criticalStrike"
               },
               "value": 46,
               "source": "Blizzard preview_item.stats"
@@ -214374,14 +214374,14 @@
             },
             {
               "type": {
-                "name": "versatility"
+                "name": "criticalStrike"
               },
               "value": 23,
               "source": "Blizzard preview_item.stats"
             },
             {
               "type": {
-                "name": "mastery"
+                "name": "versatility"
               },
               "value": 23,
               "source": "Blizzard preview_item.stats"
@@ -214744,14 +214744,14 @@
             },
             {
               "type": {
-                "name": "haste"
+                "name": "criticalStrike"
               },
               "value": 46,
               "source": "Blizzard preview_item.stats"
             },
             {
               "type": {
-                "name": "versatility"
+                "name": "mastery"
               },
               "value": 46,
               "source": "Blizzard preview_item.stats"
@@ -215195,7 +215195,7 @@
             },
             {
               "type": {
-                "name": "haste"
+                "name": "versatility"
               },
               "value": 65,
               "source": "Blizzard preview_item.stats"
@@ -215639,7 +215639,7 @@
             },
             {
               "type": {
-                "name": "versatility"
+                "name": "haste"
               },
               "value": 65,
               "source": "Blizzard preview_item.stats"
@@ -216076,14 +216076,14 @@
             },
             {
               "type": {
-                "name": "versatility"
+                "name": "haste"
               },
               "value": 32,
               "source": "Blizzard preview_item.stats"
             },
             {
               "type": {
-                "name": "mastery"
+                "name": "versatility"
               },
               "value": 32,
               "source": "Blizzard preview_item.stats"
@@ -216520,14 +216520,14 @@
             },
             {
               "type": {
-                "name": "versatility"
+                "name": "haste"
               },
               "value": 65,
               "source": "Blizzard preview_item.stats"
             },
             {
               "type": {
-                "name": "mastery"
+                "name": "versatility"
               },
               "value": 65,
               "source": "Blizzard preview_item.stats"
@@ -218416,7 +218416,7 @@
             },
             {
               "type": {
-                "name": "mastery"
+                "name": "haste"
               },
               "value": 49,
               "source": "Blizzard preview_item.stats"
